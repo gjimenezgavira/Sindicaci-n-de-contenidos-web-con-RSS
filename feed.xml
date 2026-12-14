@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+  <channel>
+    <title>Marcado y Web: blog de 1º DAW</title>
+    <link>https://TU-SITIO.example/</link>
+    <description>Noticias sobre desarrollo web y lenguajes de marcas</description>
+    <item>
+      <title>Novedades de las herramientas para desarrolladores de Chrome (noviembre de 2026)</title>
+      <link>https://developer.chrome.com/blog/new-in-devtools-november-2026?hl=es-419</link>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Chrome DevTools mejora la inspección de CSS y añade un editor visual para el posicionamiento con anclas.</description>
+      <guid>https://developer.chrome.com/blog/new-in-devtools-november-2026?hl=es-419</guid>
+    </item>
+    <item>
+      <title>Novedades de HTML y CSS presentadas en Google I/O 2026</title>
+      <link>https://developer.chrome.com/blog/new-in-web-ui-io26?hl=es-419</link>
+      <pubDate>Wed, 02 Dec 2026 13:00:00 +0100</pubDate>
+      <description>Resumen de las nuevas funciones de interfaz web: funciones personalizadas de CSS, transiciones de vistas y HTML en Canvas.</description>
+      <guid>https://developer.chrome.com/blog/new-in-web-ui-io26?hl=es-419</guid>
+    </item>
+  </channel>
+</rss>
